@@ -1,0 +1,122 @@
+/* css/main.css */
+
+/* 음식점 목록 컨테이너 */
+.restaurant-list-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.restaurant-list-container h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 22px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 음식점 목록 */
+.restaurant-list {
+    /* 현재는 ul 태그에 스타일이 없지만, 추후 그리드 레이아웃 등으로 변경 가능 */
+}
+
+.restaurant-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #f0f0f0;
+    transition: background-color 0.3s;
+}
+
+.restaurant-item:last-child {
+    border-bottom: none;
+}
+
+.restaurant-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* 카테고리 뱃지 */
+.category-badge {
+    background-color: #ff6b6b;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    flex-shrink: 0; /* 크기가 줄어들지 않도록 설정 */
+    margin-right: 15px;
+    width: 50px;
+    text-align: center;
+}
+
+/* 음식점 이름 */
+.restaurant-name {
+    font-size: 18px;
+    font-weight: 500;
+    flex-grow: 1; /* 남은 공간을 모두 차지 */
+}
+
+.restaurant-name a:hover {
+    text-decoration: underline;
+    color: #000;
+}
+
+/* 음식점 주소 */
+.restaurant-address {
+    font-size: 14px;
+    color: #888;
+    flex-shrink: 0;
+}
+
+/* 결과 없음 메시지 */
+.no-results {
+    padding: 50px 20px;
+    text-align: center;
+    color: #888;
+    font-size: 16px;
+}
+
+/* 검색 컨테이너 스타일 */
+.search-container {
+    margin-bottom: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.search-container form {
+    display: flex;
+}
+
+.search-container input[type="text"] {
+    flex-grow: 1;
+    border: 2px solid #ddd;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-container input[type="text"]:focus {
+    border-color: #ff6b6b;
+}
+
+.search-container button {
+    padding: 0 25px;
+    border: none;
+    background-color: #ff6b6b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #e85a5a;
+}

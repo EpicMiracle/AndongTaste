@@ -1,0 +1,196 @@
+/* css/review.css */
+
+/* 회원가입/로그인 폼과 유사한 컨테이너 사용 */
+.form-container {
+    width: 100%;
+    max-width: 760px; /* 리뷰 폼은 너비를 조금 더 넓게 */
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+    font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+}
+
+.form-group textarea {
+    resize: vertical; /* 수직으로만 크기 조절 가능 */
+}
+
+/* 별점(rating) 스타일 */
+.rating {
+    display: flex;
+    flex-direction: row-reverse; /* 별을 오른쪽부터 채우기 위해 순서 뒤집기 */
+    justify-content: flex-end;
+    border: none;
+}
+
+.rating > input {
+    display: none; /* 라디오 버튼 숨기기 */
+}
+
+.rating > label {
+    position: relative;
+    width: 1.1em;
+    font-size: 2.5rem; /* 별 크기 */
+    color: #FFD700; /* 금색 */
+    cursor: pointer;
+    margin: 0 0.1em;
+}
+
+.rating > label::before {
+    content: "★";
+    position: absolute;
+    opacity: 0;
+}
+
+.rating > label:hover:before,
+.rating > label:hover ~ label:before {
+    opacity: 1;
+}
+
+.rating > input:checked ~ label:before {
+    opacity: 1;
+}
+
+.rating > input:checked ~ label {
+    color: #ddd; /* 선택되지 않은 별 색상 */
+}
+.rating:hover > input:checked ~ label {
+    color: #FFD700; /* 호버 시 선택된 별 색상 유지 */
+}
+
+.form-group .button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+}
+
+
+/* --- 리뷰 상세 보기 (view.php) 스타일 --- */
+
+.review-view-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.review-header {
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.review-header .category-badge {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.review-title {
+    font-size: 32px;
+    margin: 0 0 10px 0;
+}
+
+.review-header .restaurant-name {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 15px;
+}
+.review-header .restaurant-name a:hover {
+    text-decoration: underline;
+}
+
+.review-meta {
+    font-size: 14px;
+    color: #888;
+}
+
+.review-meta span {
+    margin-right: 15px;
+}
+
+.review-rating {
+    margin-top: 15px;
+}
+
+.review-rating .star {
+    font-size: 2rem;
+    color: #ddd;
+}
+
+.review-rating .star.filled {
+    color: #FFD700;
+}
+
+.review-content {
+    font-size: 16px;
+    line-height: 1.8;
+    min-height: 200px;
+    padding: 20px 0;
+    white-space: pre-wrap; /* 공백과 줄바꿈을 그대로 표시 */
+}
+
+.review-actions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review-actions .button-secondary {
+    background-color: #6c757d;
+}
+.review-actions .button-secondary:hover {
+    background-color: #5a6268;
+}
+
+.review-actions .button-danger {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.review-actions .button-danger:hover {
+    background-color: #c82333;
+}
